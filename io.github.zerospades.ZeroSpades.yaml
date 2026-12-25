@@ -43,7 +43,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/zerospades/zerospades
-        commit: 8a506a0f182ccd53ed914ca961a32f5b27d7fc45 
+        commit: fe992b7df3a7072b9aff6c048e369e7d630e782e
       - type: script
         dest-filename: apply_extra
         commands:
